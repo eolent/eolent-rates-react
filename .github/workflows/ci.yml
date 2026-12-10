@@ -100,5 +100,5 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 24
-      - name: Rates
-        run: node hub/scripts/requirements-check.mjs hub/docs/prd/rates.md packages/rates/src --module rates
+      - name: "Rates (the other requirements are the backend's, proven in eolent-rates-dotnet)"
+        run: node hub/scripts/requirements-check.mjs hub/docs/prd/rates.md packages/rates/src --module rates --fail-on-missing --allow-missing L1,L2,L3,L4,L5,L6,L7,L8,S1,S2,Q3

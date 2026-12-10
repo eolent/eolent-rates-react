@@ -37,10 +37,15 @@ run("npm", [
 mkdirSync(join(project, "src"));
 writeFileSync(
   join(project, "src", "index.ts"),
-  `import { createRatesClient, RatesClientProvider } from "@eolent/rates";
+  `import { createModuleRegistry } from "@eolent/core";
+import { createMessageCatalog } from "@eolent/shell/data";
+import { createRatesClient, RatesClientProvider, ratesMessages, ratesModule } from "@eolent/rates";
 import type { RatesClient } from "@eolent/rates";
 
 const client: RatesClient = createRatesClient({ baseUrl: "https://api.example.com" });
+const registry = createModuleRegistry();
+registry.register(ratesModule());
+createMessageCatalog().register("rates", ratesMessages);
 export const used = [client, RatesClientProvider];
 `,
 );
