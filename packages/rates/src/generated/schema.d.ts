@@ -24,7 +24,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        /** The last rate of a currency published on or before the date, with its publication date; without source the first source of the tenant answers. 404 when there is none. */
+        /** The last rate of a currency published on or before the date, with its publication date; without source the first source of the tenant answers. 404 when there is none, also when the tenant's source setting lists none or an unknown id. */
         get: operations["ratesExchangeRatesOnDate"];
         put?: never;
         post?: never;
@@ -146,7 +146,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
-            /** @description The last rate of a currency published on or before the date, with its publication date; without source the first source of the tenant answers. 404 when there is none. */
+            /** @description The last rate of a currency published on or before the date, with its publication date; without source the first source of the tenant answers. 404 when there is none, also when the tenant's source setting lists none or an unknown id. */
             200: {
                 headers: {
                     [name: string]: unknown;
