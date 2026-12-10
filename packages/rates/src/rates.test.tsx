@@ -74,7 +74,7 @@ const type = (label: RegExp | string, value: string, index = 0) => {
 };
 
 describe("the rates screen", () => {
-  it(`lists the rates and sends the filters to the backend ${requirement("requirement", "U1")}`, async () => {
+  it(`lists the rates and sends the filters to the backend ${requirement("requirement", "U1,Q1")}`, async () => {
     const { client, calls } = fakeClient(page(cnb, ecb));
     show(client);
     const table = await screen.findByRole("table");
@@ -101,7 +101,7 @@ describe("the rates screen", () => {
     });
   });
 
-  it(`answers the rate on a date with its publication date and attribution ${requirement("requirement", "U1")}`, async () => {
+  it(`answers the rate on a date with its publication date and attribution ${requirement("requirement", "U1,Q2")}`, async () => {
     const { client, calls } = fakeClient({ ...page(), [onDate]: () => cnb });
     show(client);
     type("Date", "2026-12-05");
@@ -117,7 +117,7 @@ describe("the rates screen", () => {
     expect(calls.at(-1)?.options).toMatchObject({ path: { date: "2026-12-05" }, query: { currency: "HUF" } });
   });
 
-  it(`says when there is no rate ${requirement("requirement", "U1")}`, async () => {
+  it(`says when there is no rate ${requirement("requirement", "U1,Q2")}`, async () => {
     const { client } = fakeClient({
       ...page(),
       [onDate]: () => {
