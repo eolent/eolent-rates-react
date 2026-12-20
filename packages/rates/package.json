@@ -1,6 +1,6 @@
 {
   "name": "@eolent/rates",
-  "version": "0.2.0-alpha.9",
+  "version": "0.2.0-alpha.13",
   "description": "The exchange rate screens of Eolent: the published rates with filters and the rate on a date, as a frontend module (routes, menu, permissions) for the shell. An add-on module, released with eolent-rates-dotnet.",
   "license": "Apache-2.0",
   "repository": {
