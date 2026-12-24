@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.2.0-alpha.15
+
+**Upgrade from `0.2.0-alpha.14`:** install `@eolent/rates` `0.2.0-alpha.15` with the backend `Eolent.Rates` `0.2.0-alpha.15`, on the kit `>=0.2.0-alpha.7 <0.3.0` (built and tested against `0.2.0-alpha.15`). The API description did not change, so the generated types are the same.
+
+- Released with every kernel release at the kernel's version (hub ADR 0024); the package itself did not change.
+
 ## 0.2.0-alpha.14
 
 **Upgrade from `0.2.0-alpha.13`:** install `@eolent/rates` `0.2.0-alpha.14` with the backend `Eolent.Rates` `0.2.0-alpha.14`, on the kit `>=0.2.0-alpha.7 <0.3.0` (built and tested against `0.2.0-alpha.14`). The API description did not change, so the generated types are the same.
