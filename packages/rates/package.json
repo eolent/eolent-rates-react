@@ -1,6 +1,6 @@
 {
   "name": "@eolent/rates",
-  "version": "0.2.0-alpha.15",
+  "version": "0.2.0-alpha.16",
   "description": "The exchange rate screens of Eolent: the published rates with filters and the rate on a date, as a frontend module (routes, menu, permissions) for the shell. An add-on module, released with eolent-rates-dotnet.",
   "license": "Apache-2.0",
   "repository": {
@@ -26,10 +26,10 @@
     "react": "^19.0.0"
   },
   "devDependencies": {
-    "@eolent/api-client": "0.2.0-alpha.15",
-    "@eolent/core": "0.2.0-alpha.15",
-    "@eolent/shell": "0.2.0-alpha.15",
-    "@eolent/ui": "0.2.0-alpha.15",
+    "@eolent/api-client": "0.2.0-alpha.16",
+    "@eolent/core": "0.2.0-alpha.16",
+    "@eolent/shell": "0.2.0-alpha.16",
+    "@eolent/ui": "0.2.0-alpha.16",
     "@testing-library/dom": "10.4.2",
     "@testing-library/react": "16.3.3",
     "@types/react": "19.3.0",
